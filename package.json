@@ -1,0 +1,16 @@
+{
+  "name": "ramz-qr",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "رَمْز — مولّد رموز QR ديناميكية على Cloudflare (Worker + KV + Pages)",
+  "scripts": {
+    "dev": "node dev/server.mjs",
+    "icons": "node genicons.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "qrcode-generator": "^2.0.4",
+    "simple-icons": "^13.21.0"
+  }
+}
