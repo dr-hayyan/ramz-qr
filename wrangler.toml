@@ -1,0 +1,14 @@
+name = "ramz-qr-api"
+main = "worker/src/index.js"
+compatibility_date = "2025-06-01"
+
+# KV namespace that holds users, sessions, links and the code -> user pointer.
+[[kv_namespaces]]
+binding = "QR_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+# Origin of the Pages site that may call this API.
+ALLOWED_ORIGINS = "https://ramz.pages.dev"
+# Where "/" sends a visitor.
+SITE_URL = "https://ramz.pages.dev"
